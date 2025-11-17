@@ -1,9 +1,14 @@
 <!-- Styling Link-->
-<link rel="stylesheet" href="./Content/engrtrackline.css">
+<!-- <link rel="stylesheet" href="./Contents/engrtrackline.css"> -->
 
-## Engineering Trackline
+<div style="color:MediumSeaGreen;">
 
-My path toward engineering knowledge. 
+## Engr Trackline
 
+[Electronics](./Electronics/)
 
 [Mathematics](./Mathematics/README.md)
+
+[Robotics](./Robotics/)
+
+</div>
