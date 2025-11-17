@@ -1,14 +1,11 @@
 <!-- Styling Link-->
-<!-- <link rel="stylesheet" href="./Contents/engrtrackline.css"> -->
+<link rel="stylesheet" href="./Contents/engrtrackline.css">
 
-<div style="color:MediumSeaGreen;">
-
-## Engr Trackline
+## EngrTrackline
 
 [Electronics](./Electronics/)
 
-[Mathematics](./Mathematics/README.md)
+[Mathematics](./Mathematics/)
 
 [Robotics](./Robotics/)
 
-</div>
