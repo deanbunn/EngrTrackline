@@ -1,2 +1,8 @@
 ﻿/* ====================== EngrTrackline (2025-11-17) =======================*/
 body { font-family: 'Lucida Sans Unicode','Lucida Grande', sans-serif; background-color: #FFFFFF; color: #002855;}
+
+.et-navbar-container { box-shadow: 10px grey; }
+.et-navbar { list-style-type: none; margin: 0; padding: 0; overflow: hidden; background-color: green;}
+.et-navbar li { float: left;}
+.et-navbar li a { display: block; color: white; text-align: center; padding: 15px 15px; text-decoration: none;}
+.et-navbar li a:hover { background-color: lightgreen;}
