@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="300" height="60" viewBox="0 0 300 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title {
+        font: 700 30px/1 sans-serif;
+        text-anchor: middle;
+        dominant-baseline: middle;
+        fill: #D4AF37; /* gold */
+      }
+    </style>
+  </defs>
+
+  <!-- Gold text only -->
+  <text x="150" y="30" class="title">ENGR Trackline</text>
+</svg>
