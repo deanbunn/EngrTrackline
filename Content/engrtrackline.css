@@ -4,5 +4,5 @@ body { font-family: 'Lucida Sans Unicode','Lucida Grande', sans-serif; backgroun
 .et-navbar-container { box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3); }
 .et-navbar { list-style-type: none; margin: 0; padding: 0; overflow: hidden; background-color: #1A3E68}
 .et-navbar li { float: left;}
-.et-navbar li a { text-transform:uppercase; display: block; color:#ffffff; text-align: center; text-decoration: none; padding:18px 18px; border-left: #CCD4E0; border-left-style: solid; border-width: 1px; }
+.et-navbar li a { text-transform:uppercase; display: block; color:#ffffff; text-align: center; text-decoration: none; padding:14px 14px; border-left: #CCD4E0; border-left-style: solid; border-width: 1px; }
 .et-navbar li a:hover { background-color: #ffbf00; color:#1e4778;}
