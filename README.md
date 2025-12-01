@@ -1,11 +1,6 @@
-<!-- Styling Link-->
-<link rel="stylesheet" href="./Contents/engrtrackline.css">
-
 ## EngrTrackline
 
-[Electronics](./Electronics/)
+A project aimed at chronicling my journey of learning and advancement in electronics, mathematics, and robotics.
 
-[Mathematics](./Mathematics/)
 
-[Robotics](./Robotics/)
 
