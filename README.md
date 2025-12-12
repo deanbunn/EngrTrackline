@@ -62,3 +62,42 @@ Create Database Super User
 ```bash
 python manage.py createsuperuser
 ```
+
+### SQLite3 Commands
+
+Install SQLite3
+```bash
+sudo apt install sqlite3
+```
+Open Default Django Project Database
+```bash
+sqlite3 db.sqlite3
+```
+Show All Tables
+```
+.tables 
+```
+Turn on Headers
+```
+.headers on
+```
+Change to Column View
+```
+.mode column
+```
+View Current Mode
+```
+.mode
+```
+Exit SQLite3
+```
+.exit
+```
+Export SQL Query Output to CSV
+```bash
+sqlite3 db.sqlite3 ".mode csv" ".headers on" ".output ./activitylog/reading_log.csv" "SELECT strftime('%Y-%m-%d %H:%M:%S',datetime(logged, 'localtime')) AS logged,leg,pages,title,author FROM tracklineapp_reading_leg INNER JOIN tracklineapp_book ON tracklineapp_reading_leg.book_id = tracklineapp_book.id;"
+```
+Export SQL Query Output to Text File
+```bash
+sqlite3 db.sqlite3 ".mode column" ".headers on" ".output ./activitylog/reading_log.txt" "SELECT strftime('%Y-%m-%d %H:%M:%S',datetime(logged, 'localtime')) AS logged,leg,pages,title,author FROM tracklineapp_reading_leg INNER JOIN tracklineapp_book ON tracklineapp_reading_leg.book_id = tracklineapp_book.id;"
+```
