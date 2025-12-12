@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils import timezone
 
 
 class Book(models.Model):
@@ -14,7 +15,7 @@ class Reading_Leg(models.Model):
     book = models.ForeignKey(Book, on_delete=models.CASCADE)
     leg = models.TextField()
     pages = models.IntegerField(default=0)
-    logged = models.DateTimeField(auto_now=True)
+    logged = models.DateTimeField(default=timezone.now)
 
     def __str__(self):
         return f"Reading log entry on {self.logged.strftime('%Y-%m-%d %H:%M')}"
